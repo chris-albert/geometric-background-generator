@@ -190,7 +190,7 @@ export function TerrainControlPanel({ config, onChange, onRegenerate }: TerrainC
               label={`Cell Size: ${config.cellSize.toFixed(2)}`}
               value={config.cellSize}
               onChange={(cellSize) => onChange({ cellSize })}
-              min={0.5}
+              min={0.2}
               max={3}
               step={0.05}
             />
